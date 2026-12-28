@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White-label lending API | Tribeca Credit</title>
+<meta name="description" content="Software platforms can direct clients to a white-label application or use the REST API to collect and submit financing requests.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="./">Tribeca <span>Credit</span></a>
+    <nav aria-label="Main">
+      <a href="./#guides">Guides</a>
+      <a href="openapi.json">OpenAPI</a>
+      <a href="./#faq">FAQ</a>
+      <a href="https://tribecacredit.com">tribecacredit.com ↗</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article>
+  <a class="back" href="./#guides">← All guides</a>
+  <h1>White-label lending API</h1>
+  <p class="lead">Software platforms can direct clients to a white-label application or use the REST API to collect and submit financing requests.</p>
+  <h2>Register your platform</h2>
+  <p>Send <code>POST /v1/partners/register</code> to <code>https://tribecacredit.com</code>. Registration is public. See the <a href="openapi.json">OpenAPI specification</a> for required fields and the <code>platform</code> partner type.</p>
+  <p>The response includes <code>partner_id</code>, <code>slug</code>, <code>white_label_url</code> and <code>api_key</code>. Save the sandbox key when it appears. It is shown only once.</p>
+  <h2>Use the application link</h2>
+  <p>Complete account verification and sign the partner agreement. Share your <code>white_label_url</code> with clients so they can apply directly. Follow their submissions in the <a href="https://tribecacredit.com/partner-portal">partner workspace</a>.</p>
+  <h2>Test an API integration</h2>
+  <p>Use your sandbox key in place of <code>tc_test_YOUR_KEY</code>. This request returns sample lenders. Sandbox requests never reach a lender.</p>
+  <pre><code>curl -s https://tribecacredit.com/v1/lenders \
+  -H "Authorization: Bearer tc_test_YOUR_KEY"</code></pre>
+  <ol>
+    <li>Send a request to <code>POST /v1/deals/prequalify</code>. Display results as program matches.</li>
+    <li>Obtain borrower consent before calling <code>POST /v1/deals/submit</code>. Include <code>partner_deal_ref</code> for safe retries.</li>
+    <li>Read status and events with <code>GET /v1/deals/{id}</code>. To receive callbacks, register an HTTPS URL with <code>POST /v1/webhooks</code>.</li>
+  </ol>
+  <p>Live keys require account verification and approval. See the <a href="README.md">Markdown quickstart</a> for request examples.</p>
+</article>
+</main>
+<footer>
+  <div class="links">
+    <a href="https://tribecacredit.com">Tribeca Credit</a>
+    <span>New York, NY</span>
+    <a href="tel:+19177246262">(917) 724-6262</a>
+    <a href="mailto:hello@tribecacredit.com">hello@tribecacredit.com</a>
+  </div>
+  <p>Tribeca Credit is not a bank, is not FDIC-insured and does not accept deposits. Third-party lenders provide financing and make all credit decisions. A match is not an approval.</p>
+</footer>
+</body>
+</html>

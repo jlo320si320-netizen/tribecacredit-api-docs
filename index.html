@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developer and partner documentation | Tribeca Credit</title>
+<meta name="description" content="Explore Tribeca Credit partner onboarding, commercial financing requests, sandbox access and the six REST API operations.">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tribecacredit.com/#organization",
+      "name": "Tribeca Credit",
+      "url": "https://tribecacredit.com",
+      "sameAs": [
+        "https://tribecacredit.com"
+      ],
+      "email": "hello@tribecacredit.com",
+      "telephone": "(917) 724-6262"
+    },
+    {
+      "@type": "WebAPI",
+      "name": "Tribeca Credit Partner REST API",
+      "url": "https://tribecacredit.com/developers",
+      "documentation": "https://tribecacredit.com/.well-known/openapi.json",
+      "provider": {
+        "@id": "https://tribecacredit.com/#organization"
+      },
+      "description": "Register partners, list lenders, prequalify businesses, submit deals, read deal status and register webhooks over HTTPS."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who can become a partner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Onboarding is open to agencies, brokers, ISOs, CPAs, equipment dealers, commercial real estate brokers, software platforms and companies operating AI agents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who makes the credit decision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Third-party lenders provide financing and decide approvals, rates and terms. A match is not an approval. Tribeca Credit accepts SBA 7(a) and SBA 504 requests but does not make SBA loans."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Tribeca Credit offer merchant cash advances?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tribeca Credit focuses on amortizing commercial financing and does not offer merchant cash advances. The MCA calculator is educational only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When can I use a live API key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Registration provides a sandbox key. Live keys are available after account verification and approval."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="./">Tribeca <span>Credit</span></a>
+    <nav aria-label="Main">
+      <a href="./#guides">Guides</a>
+      <a href="openapi.json">OpenAPI</a>
+      <a href="./#faq">FAQ</a>
+      <a href="https://tribecacredit.com">tribecacredit.com ↗</a>
+    </nav>
+  </div>
+</header>
+<main>
+<h1>Developer &amp; partner documentation</h1>
+<p class="lead">Tribeca Credit is a New York–based B2B commercial financing distribution platform and brokerage. Use a white-label link to refer clients or integrate financing requests into your software.</p>
+<div class="grid">
+  <div>
+    <h2 id="guides">Guides</h2>
+    <a class="row" href="white-label-lending-api.html"><span><strong>White-label lending API</strong><small>Connect your application link or integrate the REST API.</small></span><span aria-hidden="true">→</span></a>
+    <a class="row" href="iso-broker-platform.html"><span><strong>ISO and broker platform</strong><small>Choose how to submit and track client requests.</small></span><span aria-hidden="true">→</span></a>
+    <a class="row" href="cpa-agency-referral-program.html"><span><strong>CPA and agency referral program</strong><small>Refer a client through your branded application link.</small></span><span aria-hidden="true">→</span></a>
+    <a class="row" href="lendflow-lendio-alternatives.html"><span><strong>Comparing lending platforms</strong><small>Evaluate alternatives to Lendflow and Lendio by workflow.</small></span><span aria-hidden="true">→</span></a>
+    <a class="row" href="ai-agent-lending-tools.html"><span><strong>AI agent lending tools</strong><small>Map six OpenAPI operations to HTTPS requests.</small></span><span aria-hidden="true">→</span></a>
+  </div>
+  <aside>
+    <h2>Try the sandbox</h2>
+    <p><a href="https://tribecacredit.com/partners/apply">Register as a partner</a> and save your sandbox key. It appears only once.</p>
+    <p>Replace <code>tc_test_YOUR_KEY</code> with your key to list sample lenders.</p>
+    <pre><code>curl -s https://tribecacredit.com/v1/lenders \
+  -H "Authorization: Bearer tc_test_YOUR_KEY"</code></pre>
+    <p>Sandbox requests use the same API base URL, <code>https://tribecacredit.com</code>. Nothing is sent to a lender.</p>
+    <div class="links"><a href="openapi.json">OpenAPI 3.1 JSON</a><a href="https://tribecacredit.com/developers">Developer reference ↗</a></div>
+  </aside>
+</div>
+<section>
+  <h2>Markdown references</h2>
+  <div class="links">
+    <a href="README.md">API quickstart</a>
+    <a href="docs/partner-distribution.md">Partner distribution</a>
+    <a href="docs/financing-programs.md">Financing programs</a>
+    <a href="docs/ai-agent-tools.md">Agent tools and examples</a>
+  </div>
+</section>
+<section class="faq">
+  <h2 id="faq">Frequently asked questions</h2>
+  <h3>Who can become a partner?</h3>
+  <p>Onboarding is open to agencies, brokers, ISOs, CPAs, equipment dealers, commercial real estate brokers, software platforms and companies operating AI agents.</p>
+  <h3>Who makes the credit decision?</h3>
+  <p>Third-party lenders provide financing and decide approvals, rates and terms. A match is not an approval. Tribeca Credit accepts SBA 7(a) and SBA 504 requests but does not make SBA loans.</p>
+  <h3>Does Tribeca Credit offer merchant cash advances?</h3>
+  <p>No. Tribeca Credit focuses on amortizing commercial financing and does not offer merchant cash advances. The MCA calculator is educational only.</p>
+  <h3>When can I use a live API key?</h3>
+  <p>Registration provides a sandbox key. Live keys are available after account verification and approval.</p>
+</section>
+</main>
+<footer>
+  <div class="links">
+    <a href="https://tribecacredit.com">Tribeca Credit</a>
+    <span>New York, NY</span>
+    <a href="tel:+19177246262">(917) 724-6262</a>
+    <a href="mailto:hello@tribecacredit.com">hello@tribecacredit.com</a>
+  </div>
+  <p>Tribeca Credit is not a bank, is not FDIC-insured and does not accept deposits. Third-party lenders provide financing and make all credit decisions. A match is not an approval.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI agent lending tools | Tribeca Credit</title>
+<meta name="description" content="Six agent tools map directly to REST operations. Discover them through OpenAPI 3.1 and call them over HTTPS. Tribeca Credit does not host an MCP server.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="./">Tribeca <span>Credit</span></a>
+    <nav aria-label="Main">
+      <a href="./#guides">Guides</a>
+      <a href="openapi.json">OpenAPI</a>
+      <a href="./#faq">FAQ</a>
+      <a href="https://tribecacredit.com">tribecacredit.com ↗</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article>
+  <a class="back" href="./#guides">← All guides</a>
+  <h1>AI agent lending tools</h1>
+  <p class="lead">Six agent tools map directly to REST operations. Discover them through OpenAPI 3.1 and call them over HTTPS. Tribeca Credit does not host an MCP server.</p>
+  <h2>Register the operator</h2>
+  <p>The legal entity operating the agent is the contracting party. For <code>partner_type</code> set to <code>ai_agent</code>, supply the entity’s name in <code>operator_name</code>. See the <a href="docs/ai-agent-tools.md">registration example (Markdown)</a>.</p>
+  <p>Use <code>https://tribecacredit.com</code> as the base URL. Registration is public. All other requests require <code>Authorization: Bearer &lt;api_key&gt;</code>. Save the sandbox key at registration because it appears only once. Live keys require verification and approval.</p>
+  <h2>Tool and endpoint reference</h2>
+  <h3><code>register_partner</code></h3>
+  <p><code>POST /v1/partners/register</code> — Register the operating entity and receive a sandbox key.</p>
+  <h3><code>list_lenders</code></h3>
+  <p><code>GET /v1/lenders</code> — Filter by product or state. Sandbox keys return sample lenders.</p>
+  <h3><code>prequalify_deal</code></h3>
+  <p><code>POST /v1/deals/prequalify</code> — Return program matches. Never present them as approvals.</p>
+  <h3><code>submit_deal</code></h3>
+  <p><code>POST /v1/deals/submit</code> — Obtain borrower consent first. Include <code>partner_deal_ref</code> for safe retries.</p>
+  <h3><code>get_deal_status</code></h3>
+  <p><code>GET /v1/deals/{id}</code> — Read status and events for a deal owned by the authenticated partner.</p>
+  <h3><code>register_webhook</code></h3>
+  <p><code>POST /v1/webhooks</code> — Register an HTTPS callback. Save the signing secret when shown.</p>
+  <h2>Integration limits</h2>
+  <p>The API rejects merchant cash advances and sales-based products. Syndication is unavailable through the API.</p>
+  <div class="links"><a href="openapi.json">Local OpenAPI specification</a><a href="https://tribecacredit.com/.well-known/openapi.json">Live specification ↗</a></div>
+</article>
+</main>
+<footer>
+  <div class="links">
+    <a href="https://tribecacredit.com">Tribeca Credit</a>
+    <span>New York, NY</span>
+    <a href="tel:+19177246262">(917) 724-6262</a>
+    <a href="mailto:hello@tribecacredit.com">hello@tribecacredit.com</a>
+  </div>
+  <p>Tribeca Credit is not a bank, is not FDIC-insured and does not accept deposits. Third-party lenders provide financing and make all credit decisions. A match is not an approval.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jlo320si320-netizen.github.io/tribecacredit-api-docs/sitemap.xml
