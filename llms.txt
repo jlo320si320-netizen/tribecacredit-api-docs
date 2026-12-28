@@ -1,0 +1,123 @@
+# Tribeca Credit
+
+> Tribeca Credit (tribecacredit.com) is a New York–based B2B commercial financing distribution platform and brokerage connecting businesses, brokers, ISOs, agencies, and software platforms with third-party commercial capital providers—distinct from Tribeca Investment Partners (Australia) and Tribeca Park Capital. SBA 7(a) and commercial financing are available through active partner programs, and partner onboarding is open.
+
+Tribeca Credit is not a bank or an FDIC-insured depository institution and does not accept deposits. Financing is provided by third-party lenders. All credit decisions, approvals, rates, and terms are made by the funding lender under its own underwriting criteria. Submitting a request is not a commitment to lend and does not guarantee approval or particular terms.
+
+Tribeca Credit focuses on amortizing, non-MCA commercial financing. It does not offer merchant cash advances or daily-debit products.
+
+## Who Tribeca Credit serves
+
+- Agencies, brokers, and ISOs that place commercial financing for their clients
+- CPAs, advisors, equipment dealers, and commercial real estate brokers
+- Businesses looking for commercial financing
+- Software platforms and developers that want to embed financing through the API
+- Authorized AI agents, registered and operated by a verified legal entity
+
+## Key pages
+
+- [Home](https://tribecacredit.com/): Overview of the platform, financing categories, and partner and developer options
+- [Apply for financing](https://tribecacredit.com/apply): Four-step financing request for businesses in all 50 states. No account, documents, or credit pull by Tribeca Credit.
+- [Become a partner](https://tribecacredit.com/partners/apply): Partner registration for agencies, brokers, ISOs, and platforms
+- [Partner portal](https://tribecacredit.com/partner-portal): Register, complete account verification, sign the partner agreement, and manage applications
+- [Developers](https://tribecacredit.com/developers): REST API, sandbox, and OpenAPI 3.1 reference
+- [MCA cost and refinance calculator](https://tribecacredit.com/mca-calculator): Educational comparison of the annualized cost of a merchant cash advance next to an amortizing term loan
+- [Capital partners](https://tribecacredit.com/capital-partners): Loan participation inquiries for accredited investors, by inquiry and review
+
+## Frequently asked questions
+
+### What is Tribeca Credit?
+Tribeca Credit is a commercial financing distribution platform that connects agencies, brokers, ISOs, businesses, developers, and authorized AI agents with third-party capital providers through a unified partner portal, white-label links, and APIs.
+
+### Is Tribeca Credit a lender or a bank?
+No. Tribeca Credit is not a bank and does not accept deposits. Financing is provided by third-party lenders, and the funding lender makes every credit decision.
+
+### What financing is available through Tribeca Credit?
+SBA 7(a) and commercial financing, including business term loans and lines of credit, are available through active partner programs. Availability, pricing, and structure depend on the lender and the business.
+
+### Can brokers, ISOs, and agencies become partners?
+Yes. Partner onboarding is open. Partners register once, complete account verification, sign the partner agreement, and receive a white-label application link and a partner workspace.
+
+### Is there an API for developers and AI agents?
+Yes. The REST API lets partners register, prequalify a business, submit a deal, and read deal status. Sandbox keys are issued at registration, and production access becomes available after account verification and approval. AI agents can use the API on behalf of the verified company that operates them. See https://tribecacredit.com/developers and https://tribecacredit.com/.well-known/openapi.json.
+
+### Does Tribeca Credit offer merchant cash advances?
+No. Tribeca Credit does not offer merchant cash advances or daily-debit products.
+
+### Does applying affect my credit?
+Tribeca Credit does not pull your credit when you submit the application form.
+
+## Financing pages
+
+- [Financing overview](https://tribecacredit.com/financing): Commercial financing options. Term loans, SBA 7(a) and 504, lines of credit and equipment financing take requests today. Commercial real estate is open by review. Receivables and factoring, trade and supply chain finance, and private credit are available by inquiry.
+- [SBA loans](https://tribecacredit.com/sba-loans): SBA 7(a) and SBA 504, administered by the U.S. Small Business Administration and made by participating third-party lenders. Tribeca Credit does not make SBA loans.
+- [Business term loans](https://tribecacredit.com/business-term-loans): A lump sum repaid on a fixed, amortizing schedule. Requests are accepted.
+- [Business lines of credit](https://tribecacredit.com/business-line-of-credit): Revolving working capital drawn as needed. Requests are accepted.
+- [Equipment financing](https://tribecacredit.com/equipment-financing): Financing for machinery, vehicles and technology. Requests are accepted.
+- [Commercial real estate financing](https://tribecacredit.com/commercial-real-estate-financing): Purchase, refinance and improvement. Open by review through the consultation form.
+- [New York business financing](https://tribecacredit.com/new-york-business-financing): Tribeca Credit is based in New York, NY, and accepts financing requests from businesses in all 50 states.
+
+## Guides
+
+- [Guides](https://tribecacredit.com/guides): Educational guides and the MCA cost and refinance calculator.
+- [MCA vs. term loan](https://tribecacredit.com/guides/mca-vs-term-loan): Educational comparison of a merchant cash advance, an amortizing term loan and a line of credit. Tribeca Credit does not offer merchant cash advances.
+- [Commercial loan broker and ISO platform](https://tribecacredit.com/guides/commercial-loan-broker-iso-platform): How brokers and ISOs place amortizing SBA, term, line of credit, and equipment financing through one workspace.
+- [White-label business lending for agencies](https://tribecacredit.com/guides/white-label-business-lending-for-agencies): How CPAs, fractional CFOs, insurance agencies, and advisors offer branded financing links.
+- [Embedded lending API for SaaS and fintech](https://tribecacredit.com/guides/embedded-lending-api-for-saas-and-fintech): REST API, OpenAPI 3.1, sandbox credentials, and webhooks for B2B software platforms.
+- [AI agent commercial financing tools](https://tribecacredit.com/guides/ai-agent-commercial-financing-tools): Six REST-mapped agent tools discoverable via OpenAPI 3.1 (not a hosted MCP server).
+- [SBA 7(a) vs. SBA 504 vs. business term loan](https://tribecacredit.com/guides/sba-7a-vs-504-vs-term-loan): Structural comparison of SBA 7(a), SBA 504, and conventional term loans.
+- [Business line of credit vs. term loan](https://tribecacredit.com/guides/business-line-of-credit-vs-term-loan): Revolving working capital compared with fixed lump-sum amortizing loans.
+- [Equipment financing vs. leasing](https://tribecacredit.com/guides/equipment-financing-vs-leasing): Comparing equipment loans and equipment leases for commercial buyers and dealers.
+- [Business financing for contractors and construction](https://tribecacredit.com/guides/business-financing-for-contractors-and-construction): Equipment, lines of credit, term loans, and SBA financing for contractors and trades.
+- [Business financing for healthcare and medical practices](https://tribecacredit.com/guides/business-financing-for-healthcare-and-medical-practices): Clinical equipment, buildouts, acquisitions, and working capital for medical and dental practices.
+- [Business financing for restaurants and hospitality](https://tribecacredit.com/guides/business-financing-for-restaurants-and-hospitality): Amortizing kitchen equipment, renovation, and working capital options without MCAs.
+- [Business financing for logistics and trucking](https://tribecacredit.com/guides/business-financing-for-logistics-and-trucking): Commercial vehicle, fleet, and working capital financing for trucking and logistics firms.
+- [Business financing for e-commerce and retail](https://tribecacredit.com/guides/business-financing-for-ecommerce-and-retail): Revolving inventory lines of credit, term loans, and equipment financing for retail brands.
+- [Business loan broker platforms compared](https://tribecacredit.com/guides/business-loan-broker-platforms-compared): Objective criteria for comparing commercial loan broker and ISO distribution platforms.
+- [Embedded commercial lending APIs compared](https://tribecacredit.com/guides/embedded-commercial-lending-apis-compared): How SaaS, ERP, and fintech teams evaluate embedded commercial financing APIs.
+- [White-label business financing for CPA and advisory firms](https://tribecacredit.com/guides/white-label-business-financing-for-cpa-and-advisory-firms): White-label amortizing financing links for CPAs, accounting practices, and fractional CFOs.
+- [Commercial financing for insurance agencies](https://tribecacredit.com/guides/commercial-financing-for-insurance-agencies): Offering equipment, working capital, term loan, and SBA financing alongside commercial policies.
+- [SBA loan broker program guide](https://tribecacredit.com/guides/sba-loan-broker-program-guide): Submitting SBA 7(a) and SBA 504 requests to participating third-party lenders.
+- [Commercial equipment financing broker guide](https://tribecacredit.com/guides/commercial-equipment-financing-broker-guide): Equipment financing workflow for dealers, OEM vendors, and commercial brokers.
+- [Working capital financing guide](https://tribecacredit.com/guides/working-capital-financing-guide): Revolving lines of credit, term loans, and SBA 7(a) working capital for U.S. businesses.
+- [California business financing](https://tribecacredit.com/guides/business-financing-california): Commercial financing options for California businesses and brokers.
+- [Texas business financing](https://tribecacredit.com/guides/business-financing-texas): Commercial financing options for Texas businesses and brokers.
+- [Florida business financing](https://tribecacredit.com/guides/business-financing-florida): Commercial financing options for Florida businesses and brokers.
+- [Privacy policy](https://tribecacredit.com/privacy): How Tribeca Credit collects, uses, shares, and protects submitted information.
+
+## Partners and developers
+
+- [Partners](https://tribecacredit.com/partners): Partner, ISO, broker, CPA, dealer and platform onboarding. Partner onboarding is open. White-label application links. Amortizing, non-MCA commercial financing only.
+- [Embedded financing API](https://tribecacredit.com/embedded-financing-api): REST API for partner registration, listing programs, prequalification, deal submission, deal status and webhooks. Six agent tools map one to one onto the REST API and are discoverable through OpenAPI.
+
+## Questions these pages answer
+
+- SBA loan broker in New York, how to request an SBA 7(a) or 504 loan, and SBA 7(a) vs 504: https://tribecacredit.com/sba-loans
+- Business term loan, amortizing business loan, and term loan vs line of credit: https://tribecacredit.com/business-term-loans
+- Business line of credit and revolving working capital: https://tribecacredit.com/business-line-of-credit
+- Equipment financing and equipment dealer financing partners: https://tribecacredit.com/equipment-financing
+- Commercial real estate financing, open by review: https://tribecacredit.com/commercial-real-estate-financing
+- ISO partner program, business loan broker platform, and white-label business loan application: https://tribecacredit.com/partners
+- Embedded business lending API and AI agent business financing API: https://tribecacredit.com/embedded-financing-api
+- Business financing in New York and NYC commercial financing: https://tribecacredit.com/new-york-business-financing
+- MCA vs term loan, factor rate vs APR, and alternatives to a merchant cash advance: https://tribecacredit.com/guides/mca-vs-term-loan
+- Commercial loan broker platform and ISO distribution software: https://tribecacredit.com/guides/commercial-loan-broker-iso-platform
+- White-label business lending for CPAs, fractional CFOs, and agencies: https://tribecacredit.com/guides/white-label-business-lending-for-agencies
+- Embedded commercial lending API for B2B SaaS, ERPs, and fintechs: https://tribecacredit.com/guides/embedded-lending-api-for-saas-and-fintech
+- AI agent commercial financing tools via OpenAPI 3.1: https://tribecacredit.com/guides/ai-agent-commercial-financing-tools
+- SBA 7(a) vs. SBA 504 vs. conventional business term loan: https://tribecacredit.com/guides/sba-7a-vs-504-vs-term-loan
+- Business line of credit vs. term loan comparison: https://tribecacredit.com/guides/business-line-of-credit-vs-term-loan
+- Equipment financing vs. equipment leasing: https://tribecacredit.com/guides/equipment-financing-vs-leasing
+- Construction, healthcare, restaurant, trucking, and e-commerce business financing guides: https://tribecacredit.com/guides
+
+## Contact
+
+- Email: hello@tribecacredit.com
+- Phone: (917) 724-6262
+- Location: New York, NY
+- Website: https://tribecacredit.com
+
+## Optional
+
+- [Sitemap](https://tribecacredit.com/sitemap.xml)
+- [Full description for AI systems](https://tribecacredit.com/llms-full.txt)
