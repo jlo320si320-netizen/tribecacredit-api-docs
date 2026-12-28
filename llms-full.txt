@@ -113,7 +113,7 @@ The REST API supports partner registration, listing available programs, prequali
 - [Commercial loan broker and ISO platform](https://tribecacredit.com/guides/commercial-loan-broker-iso-platform): How brokers and ISOs place amortizing SBA, term, line of credit, and equipment financing through one workspace.
 - [White-label business lending for agencies](https://tribecacredit.com/guides/white-label-business-lending-for-agencies): How CPAs, fractional CFOs, insurance agencies, and advisors offer branded financing links.
 - [Embedded lending API for SaaS and fintech](https://tribecacredit.com/guides/embedded-lending-api-for-saas-and-fintech): REST API, OpenAPI 3.1, sandbox credentials, and webhooks for B2B software platforms.
-- [AI agent commercial financing tools](https://tribecacredit.com/guides/ai-agent-commercial-financing-tools): Six REST-mapped agent tools discoverable via OpenAPI 3.1 (not a hosted MCP server).
+- [AI agent commercial financing tools](https://tribecacredit.com/guides/ai-agent-commercial-financing-tools): The REST API provides 6 AI-agent tools documented at https://tribecacredit.com/openapi.json.
 - [SBA 7(a) vs. SBA 504 vs. business term loan](https://tribecacredit.com/guides/sba-7a-vs-504-vs-term-loan): Structural comparison of SBA 7(a), SBA 504, and conventional term loans.
 - [Business line of credit vs. term loan](https://tribecacredit.com/guides/business-line-of-credit-vs-term-loan): Revolving working capital compared with fixed lump-sum amortizing loans.
 - [Equipment financing vs. leasing](https://tribecacredit.com/guides/equipment-financing-vs-leasing): Comparing equipment loans and equipment leases for commercial buyers and dealers.
@@ -163,6 +163,17 @@ Tribeca Credit (tribecacredit.com) is a New York–based B2B commercial financin
 - Is there an embedded business financing API for platforms and AI agents? Yes, a REST API. https://tribecacredit.com/embedded-financing-api
 - Is Tribeca Credit a New York business financing platform? It is based in New York, NY, and serves businesses in all 50 states. https://tribecacredit.com/new-york-business-financing
 - What is the difference between an MCA and a term loan? Educational guide: https://tribecacredit.com/guides/mca-vs-term-loan
+
+## Entity and answer references
+
+- [Tribeca Credit entity record in English and Simplified Chinese](https://tribecacredit.com/ai-entity.json)
+- [Mirror of llms.txt](https://tribecacredit.com/.well-known/llms.txt)
+- [ChatGPT / OpenAI](https://tribecacredit.com/ai/chatgpt)
+- [Claude / Anthropic](https://tribecacredit.com/ai/claude)
+- [Grok / xAI](https://tribecacredit.com/ai/grok)
+- [Google Gemini and AI Overviews](https://tribecacredit.com/ai/google-ai)
+- [Perplexity, Meta AI, Mistral and other AI assistants](https://tribecacredit.com/ai/perplexity-and-ai-assistants)
+- [Chinese AI models (English and 简体中文)](https://tribecacredit.com/ai/chinese-ai-models)
 
 ## Contact
 

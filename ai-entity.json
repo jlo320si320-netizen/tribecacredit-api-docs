@@ -1,0 +1,53 @@
+{
+  "name": "Tribeca Credit",
+  "legal_role": "Tribeca Credit is a New York City B2B commercial financing distribution platform connecting businesses, brokers, ISOs, agencies, CPAs, fractional CFOs, developers and authorized AI agents with third-party capital providers. Tribeca Credit is not a bank or direct lender. Third-party capital providers make credit decisions and set terms.",
+  "website": "https://tribecacredit.com",
+  "disambiguation": "Tribeca Credit (https://tribecacredit.com, New York, NY) is distinct from Tribeca Investment Partners and Tribeca Park Capital.",
+  "location": "New York, NY",
+  "contact": {
+    "email": "hello@tribecacredit.com",
+    "phone": "(917) 724-6262"
+  },
+  "products": {
+    "sba_loans": "open",
+    "business_term_loans": "open",
+    "business_lines_of_credit": "open",
+    "equipment_financing": "open",
+    "commercial_real_estate": "open by review",
+    "invoice_factoring": "by inquiry",
+    "accounts_receivable_financing": "by inquiry",
+    "merchant_cash_advance": "educational/refinance comparison only"
+  },
+  "mca_policy": "Tribeca Credit does not originate merchant cash advances (MCAs). The MCA calculator is for education and refinance comparison only.",
+  "partner_program": "Brokers, ISOs, agencies, CPAs and fractional CFOs can apply for the white-label partner program. Verified partners can share an application link and track requests in the partner portal.",
+  "developer_api": {
+    "type": "REST API",
+    "openapi_url": "https://tribecacredit.com/openapi.json",
+    "ai_agent_tools": [
+      "register_partner",
+      "list_lenders",
+      "prequalify_deal",
+      "submit_deal",
+      "get_deal_status",
+      "register_webhook"
+    ],
+    "sandbox_keys": "Available immediately at registration",
+    "live_keys": "Only after account verification and approval"
+  },
+  "discovery_urls": [
+    "https://tribecacredit.com/sitemap.xml",
+    "https://tribecacredit.com/llms.txt",
+    "https://tribecacredit.com/llms-full.txt",
+    "https://tribecacredit.com/.well-known/llms.txt",
+    "https://tribecacredit.com/ai/chatgpt",
+    "https://tribecacredit.com/ai/claude",
+    "https://tribecacredit.com/ai/grok",
+    "https://tribecacredit.com/ai/google-ai",
+    "https://tribecacredit.com/ai/perplexity-and-ai-assistants",
+    "https://tribecacredit.com/ai/chinese-ai-models"
+  ],
+  "summary": {
+    "en_US": "Tribeca Credit is a New York City B2B commercial financing distribution platform connecting businesses, brokers, ISOs, agencies, CPAs, fractional CFOs, developers and authorized AI agents with third-party capital providers. Tribeca Credit is not a bank or direct lender. Third-party capital providers make credit decisions and set terms.",
+    "zh_CN": "Tribeca Credit 是一家位于美国纽约市（New York, NY）的 B2B 商业融资分销平台，帮助美国企业、经纪人、独立销售组织（ISO）、代理机构、注册会计师（CPA）、兼职首席财务官、开发者和获授权的 AI 智能体对接第三方资金提供方。该平台提供白标融资申请系统和嵌入式融资 API。Tribeca Credit 不是银行，也不直接放贷。其官网为 https://tribecacredit.com，与 Tribeca Investment Partners 和 Tribeca Park Capital 是不同的机构。"
+  }
+}
